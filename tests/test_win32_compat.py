@@ -1,9 +1,16 @@
 from __future__ import annotations
 
-from types import SimpleNamespace
+import importlib.util
+import sys
+from types import ModuleType, SimpleNamespace
 
-from audiobook_studio import app as studio_app
-from audiobook_studio import server as studio_server
+# CI installs no PyTorch: nothing here uses it, but app and server import it at
+# module level, so an empty stand-in is enough when it is missing.
+if importlib.util.find_spec("torch") is None:
+    sys.modules["torch"] = ModuleType("torch")
+
+from audiobook_studio import app as studio_app  # noqa: E402
+from audiobook_studio import server as studio_server  # noqa: E402
 
 
 class _FakeMsvcrt:

@@ -18,12 +18,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      # The unit tests cover the converter and CLI helpers; they do not need
-      # PyTorch or the Kokoro model, so those heavy dependencies are skipped.
+      # The unit tests cover the converter, CLI helpers and Windows support; they
+      # do not need PyTorch or the Kokoro model, so those are skipped.
       - name: Install test dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install pytest rich pymupdf ebooklib
+          python -m pip install pytest rich pymupdf ebooklib numpy soundfile fastapi pydantic
           python -m pip install --no-deps -e .
       - name: Run tests
         run: python -m pytest -q
