@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kokoro-audiobook-studio"
-version = "1.1.0"
+version = "1.2.0"
 description = "Local Kokoro-82M Audiobook Studio (EPUB/PDF -> chaptered M4B/MP3) with MPS, CUDA, or CPU"
 readme = "README.md"
 authors = [{ name = "SK" }]

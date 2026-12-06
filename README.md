@@ -2,7 +2,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
-    <img src=".github/assets/banner-light.svg" alt="Kokoro Audiobook Studio: Turn textbooks and technical PDFs into chaptered M4B audiobooks, entirely on your Mac. No cloud, no per-character fees." width="100%">
+    <img src=".github/assets/banner-light.svg" alt="Kokoro Audiobook Studio: Turn textbooks and technical PDFs into chaptered M4B audiobooks on your own computer. No cloud, no per-character fees." width="100%">
   </picture>
 </p>
 <!-- /datasheet:banner -->

@@ -6,7 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-06
+
 ### Added
+- Windows 11 support: a console backend built on `msvcrt` and VT100 sequences for the menus and the
+  progress dashboard, `install.ps1` and `run.ps1`, and CUDA or CPU synthesis where there is no Apple GPU.
+  CI runs the test suite on Windows as well as macOS and Linux.
 - Interactive main menu. Running `audiobook-studio` in a terminal now opens a session that
   stays open across conversions: convert a book (with a chapter preview), convert all
   pending books, browse the library, change settings (books/output folder, voice, speed,
@@ -29,6 +34,9 @@ All notable changes to this project are documented here. The format follows
 - `--all` prints a "done / failed" summary when it finishes.
 - The voice prompt defaults to the current voice, and an invalid speed re-asks instead of
   silently falling back to 1.0x.
+
+### Removed
+- The leftover standalone command-line entry point in `audiobook_studio/converter.py`; use `audiobook-studio`.
 
 ### Fixed
 - The book picker no longer loops forever when the books folder is empty; `q` goes back.
